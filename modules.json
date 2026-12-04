@@ -402,7 +402,7 @@
       "name": "Değer Baş Harf — dev monogram harfli değerler",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -585,7 +585,7 @@
       "local": "body",
       "desing": {
         "img": "yedekparca-3-filtre.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "yuzen-gorsel",
         "name": {
           "tr": "Yeşil Vites Yedek Parça",
@@ -1659,7 +1659,7 @@
       "name": "Sayfa Katlanır — açılır «Bu bölümde» kutusu",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "ikon-ustte-yuvarlak",
         "height": "200",
         "opacity": "0.5",
@@ -1858,7 +1858,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "data": [],
       "id": "387ntw",
@@ -2241,60 +2242,74 @@
           "tr": "Daha fazla bilgi",
           "en": "Learn more"
         },
-        "linkUrl": ""
+        "linkUrl": "",
+        "stil": "kartli",
+        "desen": "noktalar"
       },
       "data": [
         {
-          "deger": "6",
+          "deger": 6,
+          "onek": "",
+          "sonek": "",
           "etiket": {
             "tr": "Parça grubu",
             "en": "Part groups",
             "ar": "مجموعات قطع"
           },
-          "not": {
+          "aciklama": {
             "tr": "",
             "en": "",
             "ar": ""
-          }
+          },
+          "ikon": "build"
         },
         {
-          "deger": "2",
+          "deger": 2,
+          "onek": "",
+          "sonek": "",
           "etiket": {
             "tr": "Etiket türü: OEM ve eşdeğer",
             "en": "Label types: OEM and equivalent",
             "ar": "نوعا الوسم: OEM ومكافئ"
           },
-          "not": {
+          "aciklama": {
             "tr": "",
             "en": "",
             "ar": ""
-          }
+          },
+          "ikon": "sell"
         },
         {
-          "deger": "14",
+          "deger": 14,
+          "onek": "",
+          "sonek": "",
           "etiket": {
             "tr": "Gün iade süresi",
             "en": "Day return window",
             "ar": "أيام مهلة الإرجاع"
           },
-          "not": {
+          "aciklama": {
             "tr": "",
             "en": "",
             "ar": ""
-          }
+          },
+          "ikon": "assignment_return"
         },
         {
-          "deger": "6",
+          "deger": 6,
+          "onek": "",
+          "sonek": "",
           "etiket": {
             "tr": "Gün açık (haftada)",
             "en": "Days open a week",
             "ar": "أيام العمل أسبوعيًا"
           },
-          "not": {
+          "aciklama": {
             "tr": "",
             "en": "",
             "ar": ""
-          }
+          },
+          "ikon": "calendar_month"
         }
       ],
       "id": "b7qzhc",
